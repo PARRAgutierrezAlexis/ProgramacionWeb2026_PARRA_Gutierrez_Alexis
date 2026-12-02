@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecNM Tuxtepec - Espacio Libre de Plástico</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- 1. Barra Superior (Gobierno de México) -->
+    <div class="top-bar">
+        <div class="container-fluid px-4 d-flex justify-content-between align-items-center">
+            
+            <!-- Logo Gobierno a la izquierda -->
+            <img src="img/gobierno.png" alt="Gobierno de México" class="logo-gobierno">
+            
+            <!-- Botones a la derecha -->
+            <div class="botones-top-bar">
+                <a href="#" class="link-top-bar">Trámites</a>
+                <a href="#" class="link-top-bar">Gobierno</a>
+                <button class="btn-gom">GOM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Encabezado Institucional (SEP / TecNM) -->
+    <div class="header-institucional">
+        <div class="container-fluid px-4">
+            <div class="d-flex justify-content-between align-items-start flex-wrap">
+                
+                <!-- Logos + Buscador -->
+                <div class="columna-logos">
+                    <div class="d-flex align-items-center logos-header">
+                        <img src="img/educacion.png" alt="SEP" class="logo-sep">
+                        <div class="separador-vertical"></div>
+                        <img src="img/tecnm.jpg" alt="TecNM" class="logo-tecnm">
+                    </div>
+                    <!-- Buscador debajo -->
+                    <div class="buscador-institucional mt-3">
+                        <input type="text" class="buscador-grande" placeholder="Buscar en el sitio...">
+                        <button class="btn-buscar"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+
+                <!-- Iconos y Links Derecha -->
+                <div class="d-flex flex-column align-items-end">
+                    <div class="accessibility-icons mb-2">
+                        <a href="#"><i class="fas fa-universal-access"></i></a>
+                        <a href="#"><i class="fas fa-envelope"></i></a>
+                        <a href="#"><i class="fas fa-calendar-alt"></i></a>
+                        <img src="https://flagcdn.com/16x12/mx.png" class="flag-icon" alt="MX">
+                        <img src="https://flagcdn.com/16x12/us.png" class="flag-icon" alt="US">
+                        <a href="#" class="btn-font" onclick="cambiarTamano(1); return false;">A+</a>
+                        <a href="#" class="btn-font" onclick="cambiarTamano(-1); return false;">A-</a>
+                        <a href="#" class="btn-font" onclick="resetTamano(); return false;">A</a>
+                    </div>
+
+                    <!-- Links con Dropdowns -->
+                    <div class="links-utiles">
+                        <div class="dropdown-inline">
+                            <a href="#" class="dropdown-toggle-custom">Alumnos ▼</a>
+                            <ul class="submenu-custom">
+                                <li><a href="#">Servicio Social</a></li>
+                                <li><a href="#">Titulación</a></li>
+                                <li><a href="#">Título y Cédula</a></li>
+                                <li><a href="#">Seguro a Estudiantes</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="#">Académicos</a>
+
+                        <div class="dropdown-inline">
+                            <a href="#" class="dropdown-toggle-custom">Egresados ▼</a>
+                            <ul class="submenu-custom">
+                                <li><a href="#">Egresados y Empleadores MCA</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="dropdown-inline">
+                            <a href="#" class="dropdown-toggle-custom">Protección de Datos Personales ▼</a>
+                            <ul class="submenu-custom">
+                                <li><a href="#">Avisos de Privacidad</a></li>
+                                <li><a href="#">Infografía</a></li>
+                            </ul>
+                        </div>
+
+                        <a href="#">Transparencia</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Menú de Navegación Principal -->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="fas fa-home"></i></a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Conócenos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Misión y Visión</a></li>
+                            <li><a class="dropdown-item" href="#">Nuestra Historia</a></li>
+                            <li><a class="dropdown-item" href="#">Organigrama</a></li>
+                            <li><a class="dropdown-item" href="#">Repositorios</a></li>
+                            <li><a class="dropdown-item" href="#">Bienestar Psicosocial</a></li>
+                            <li><a class="dropdown-item" href="#">Preguntas Frecuentes</a></li>
+                            <li><a class="dropdown-item" href="#">Histórico de Noticias</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#">Admisión</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Carreras</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Licenciaturas</a></li>
+                            <li><a class="dropdown-item" href="#">Especialidades</a></li>
+                            <li><a class="dropdown-item" href="#">Maestría en Administración</a></li>
+                            <li><a class="dropdown-item" href="#">Maestría en C. en Alimentos</a></li>
+                            <li><a class="dropdown-item" href="#">Maestría en Economía Social y Solidaria</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Investigación</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Publicaciones</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Reglamentos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Reglamentos Internos</a></li>
+                            <li><a class="dropdown-item" href="#">Documentos Administrativos</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">SGC</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Presentación SGC</a></li>
+                            <li><a class="dropdown-item" href="#">Buzón de Quejas</a></li>
+                            <li><a class="dropdown-item" href="#">Tutorial Buzón de Quejas</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#">E-Mail</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Moodle</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">E-Libro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Certificación</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 4. CARRUSEL PRINCIPAL (Banner) -->
+    <section class="hero-section">
+        <div id="carruselPrincipal" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+            
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#carruselPrincipal" data-bs-slide-to="5"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/fondo1.jpg" class="d-block w-100 imagen-carrusel" alt="Fondo 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/fondo2.jpg" class="d-block w-100 imagen-carrusel" alt="Fondo 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/fondo3.png" class="d-block w-100 imagen-carrusel" alt="Fondo 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/fondo4.jpg" class="d-block w-100 imagen-carrusel" alt="Fondo 4">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/fondo5.jpg" class="d-block w-100 imagen-carrusel" alt="Fondo 5">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/fondo6.png" class="d-block w-100 imagen-carrusel" alt="Fondo 6">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carruselPrincipal" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carruselPrincipal" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN COMUNICACIÓN (Noticias) -->
+    <section class="seccion-comunicacion">
+        <div class="container">
+            
+            <h2 class="titulo-seccion">Comunicación</h2>
+            <div class="linea-decorativa"></div>
+
+            <div id="carruselNoticias" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                
+                <div class="carousel-indicators indicadores-noticias" id="indicadoresNoticias"></div>
+
+                <div class="carousel-inner" id="carruselContenido"></div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselNoticias" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselNoticias" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN SÍGUENOS (YouTube + Facebook) -->
+    <section class="seccion-siguenos">
+        <div class="contenedor-redes">
+            
+            <h2 class="titulo-seccion">Síguenos</h2>
+            <div class="linea-decorativa"></div>
+
+            <div class="fila-redes">
+                
+                <!-- YouTube -->
+                <div class="caja-red-social">
+                    <div class="titulo-red youtube-titulo">
+                        <i class="fab fa-youtube"></i> YouTube
+                    </div>
+                    <div class="contenido-red">
+                        <iframe 
+                            class="iframe-red"
+                            src="https://www.youtube.com/watch?v=eaxXRmWyGtM"
+                            title="Video de YouTube"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Facebook -->
+                <div class="caja-red-social">
+                    <div class="titulo-red facebook-titulo">
+                        <i class="fab fa-facebook"></i> Facebook
+                    </div>
+                    <div class="contenido-red">
+                        <iframe 
+                            class="iframe-red"
+                            src="https://www.facebook.com/SomosTecNM/?ref=embed_page"
+                            title="Página de Facebook"
+                            frameborder="0"
+                            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CARRUSEL DE BOTONES GRISES -->
+    <section class="seccion-botones-grises">
+        <div class="container">
+            <div id="carruselBotones" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+                
+                <div class="carousel-indicators indicadores-botones" id="indicadoresBotones"></div>
+
+                <div class="carousel-inner" id="contenidoBotones"></div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselBotones" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselBotones" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. SITIOS DE INTERÉS -->
+    <section class="seccion-sitios">
+        <div class="container">
+            
+            <h2 class="titulo-seccion">Sitios de Interés</h2>
+            <div class="linea-decorativa"></div>
+
+            <div class="fila-sitios">
+                
+                <a href="#" class="tarjeta-sitio">
+                    <img src="img/sitio1.png" alt="CONACYT" class="logo-sitio" onerror="this.src='https://via.placeholder.com/200x120/ffffff/611232?text=CONACYT'">
+                </a>
+
+                <a href="#" class="tarjeta-sitio">
+                    <img src="img/sitio2.png" alt="CONRICYT" class="logo-sitio" onerror="this.src='https://via.placeholder.com/200x120/ffffff/611232?text=CONRICYT'">
+                </a>
+
+                <a href="#" class="tarjeta-sitio">
+                    <img src="img/sitio3.png" alt="INAI" class="logo-sitio" onerror="this.src='https://via.placeholder.com/200x120/ffffff/611232?text=INAI'">
+                </a>
+
+                <a href="#" class="tarjeta-sitio">
+                    <img src="img/sitio4.png" alt="Plataforma Nacional de Transparencia" class="logo-sitio" onerror="this.src='https://via.placeholder.com/200x120/ffffff/611232?text=Plataforma'">
+                </a>
+
+                <a href="#" class="tarjeta-sitio">
+                    <img src="img/sitio5.png" alt="Contralores Sociales" class="logo-sitio" onerror="this.src='https://via.placeholder.com/200x120/ffffff/611232?text=Contralores'">
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER UBÍCANOS (siempre visible) -->
+    <footer class="footer-ubicacion">
+        <div class="container-fluid">
+            <div class="row g-0">
+
+                <!-- Columna Izquierda: Información -->
+                <div class="col-lg-5 columna-info-footer">
+
+                    <div class="bloque-footer">
+                        <h4 class="titulo-footer">Dirección</h4>
+                        <p class="texto-footer">
+                            Calzada Dr. Víctor Bravo Ahuja Núm. 561, Col.<br>
+                            Predio el Paraíso, C.P. 68350, San Juan<br>
+                            Bautista Tuxtepec, Oaxaca
+                        </p>
+                    </div>
+
+                    <div class="bloque-footer">
+                        <h4 class="titulo-footer">Enlaces</h4>
+                        <ul class="lista-enlaces-footer">
+                            <li><a href="#">Portal de Obligaciones de Transparencia</a></li>
+                            <li><a href="#">INAI</a></li>
+                            <li><a href="#">Buzón de Sugerencias</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="bloque-footer">
+                        <h4 class="titulo-footer">Número de visitas</h4>
+                        <p class="texto-footer contador-visitas">
+                            <i class="fas fa-eye me-2"></i>
+                            <span id="contadorVisitas">000000</span>
+                        </p>
+                    </div>
+
+                    <div class="bloque-footer">
+                        <h4 class="titulo-footer">Contacto</h4>
+                        <p class="texto-footer">
+                            Email: <a href="mailto:cyd_tuxtepec@tecnm.mx">cyd_tuxtepec@tecnm.mx</a>
+                        </p>
+                        <p class="texto-footer">
+                            Conmutador: 2878756191, 28752170,<br>
+                            2878751880 o 2878751044 Ext. 114
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Columna Derecha: Mapa -->
+                <div class="col-lg-7 columna-mapa">
+                    <iframe 
+                        src="https://www.google.com/maps/place/TecNM+-+Campus+Tuxtepec/@18.0930734,-96.1458431,17z/data=!3m1!4b1!4m6!3m5!1s0x85c3e686c7470de1:0x690a6c537368e656!8m2!3d18.0930734!4d-96.1458431!16s%2Fg%2F11bv2n_gxb?hl=es-419&entry=ttu&g_ep=EgoyMDI2MDkyMi4wIKXMDSoASAFQAw%3D%3D"
+                        class="mapa-iframe"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+<!-- =========================================
+     10. FRANJA GOBIERNO (fondo guinda)
+     ========================================= -->
+<div class="franja-gobierno">
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Columna 1: Título o espacio libre -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="titulo-franja">Gobierno de México</h5>
+                <p class="texto-franja">
+                    Portal oficial del Gobierno de México
+                </p>
+            </div>
+
+            <!-- Columna 2: Enlaces -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="titulo-franja">Enlaces</h5>
+                <ul class="lista-franja">
+                    <li><a href="#">Datos abiertos de la SABG</a></li>
+                    <li><a href="#">Marco Jurídico</a></li>
+                    <li><a href="#">Plataforma Nacional de Transparencia</a></li>
+                    <li><a href="#">Transparencia para el pueblo</a></li>
+                    <li><a href="#">Alerta</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: ¿Qué es gob.mx? -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="titulo-franja">¿Qué es gob.mx?</h5>
+                <p class="texto-franja">
+                    Es el portal único de trámites, información y participación ciudadana. 
+                    <a href="#" class="enlace-franja">Leer más</a>
+                </p>
+                <ul class="lista-franja">
+                    <li><a href="#">Portal de datos abiertos</a></li>
+                    <li><a href="#">Declaración de accesibilidad</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 4: Denuncia y Redes -->
+            <div class="col-lg-3 col-md-6">
+                <p class="texto-franja">
+                    <a href="#" class="enlace-franja">Denuncia contra servidores públicos</a>
+                </p>
+
+                <h5 class="titulo-franja mt-4">Síguenos en</h5>
+                <div class="redes-franja">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <div class="telefono-franja">
+                    <i class="fas fa-phone-alt"></i>
+                    <span class="numero-telefono">079</span>
+                    <span class="texto-telefono">Comunícate, estamos<br>para ayudarte</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    <!-- Botón Flotante Cerrar -->
+    <div class="floating-close">
+        <i class="fas fa-times"></i>
+    </div>
+
+    <!-- =========================================
+         SCRIPTS
+         ========================================= -->
+    
+    <!-- Script para generar las 12 noticias -->
+    <script>
+        const noticias = [
+            { img: 'noticia1.jpg',  titulo: 'Entrega Formal del Proyecto de Electrificación en la Escuela Primaria Juan Enrique Pestalozzi' },
+            { img: 'noticia2.jpg',  titulo: 'Ceremonia de Entrega de Títulos' },
+            { img: 'noticia3.jpg',  titulo: 'Convocatoria para Integrar la Rondalla "Voces del Amor"' },
+            { img: 'noticia4.jpg',  titulo: 'Acción Inmediata para Mantener Nuestros Espacios Lindos 🤝🧹' },
+            { img: 'noticia5.jpg',  titulo: 'Inauguración del Nuevo Laboratorio de Innovación' },
+            { img: 'noticia6.jpg',  titulo: 'Concurso Estatal de Robótica 2026' },
+            { img: 'noticia7.jpg',  titulo: 'Semana Cultural y Deportiva' },
+            { img: 'noticia8.jpg',  titulo: 'Vinculación con Empresas de la Región' },
+            { img: 'noticia9.jpg',  titulo: 'Feria de Ciencias y Tecnología' },
+            { img: 'noticia10.jpg', titulo: 'Entrega de Becas a Estudiantes Destacados' },
+            { img: 'noticia11.jpg', titulo: 'Taller de Emprendimiento e Innovación' },
+            { img: 'noticia12.jpg', titulo: 'Graduación de la Generación 2022-2026' }
+        ];
+
+        const carruselInner = document.getElementById('carruselContenido');
+        const indicadores = document.getElementById('indicadoresNoticias');
+
+        const noticiasPorSlide = 4;
+        const totalSlides = Math.ceil(noticias.length / noticiasPorSlide);
+
+        for (let i = 0; i < totalSlides; i++) {
+            const slide = document.createElement('div');
+            slide.className = 'carousel-item' + (i === 0 ? ' active' : '');
+
+            const row = document.createElement('div');
+            row.className = 'row justify-content-center g-4';
+
+            for (let j = 0; j < noticiasPorSlide; j++) {
+                const index = i * noticiasPorSlide + j;
+                if (index >= noticias.length) break;
+
+                const noticia = noticias[index];
+                const col = document.createElement('div');
+                col.className = 'col-md-6 col-lg-3';
+
+                col.innerHTML = `
+                    <div class="tarjeta-noticia">
+                        <img src="img/${noticia.img}" alt="${noticia.titulo}" class="imagen-noticia" 
+                             onerror="this.src='https://via.placeholder.com/400x300/cccccc/666666?text=Noticia+${index + 1}'">
+                        <div class="cuerpo-noticia">
+                            <h5 class="titulo-noticia">${noticia.titulo}</h5>
+                            <a href="#" class="btn-leer-mas">Leer más</a>
+                        </div>
+                    </div>
+                `;
+
+                row.appendChild(col);
+            }
+
+            slide.appendChild(row);
+            carruselInner.appendChild(slide);
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('data-bs-target', '#carruselNoticias');
+            btn.setAttribute('data-bs-slide-to', i);
+            if (i === 0) btn.classList.add('active');
+            indicadores.appendChild(btn);
+        }
+    </script>
+
+    <!-- Script para generar los 9 botones grises -->
+    <script>
+        const botones = [
+            { texto: 'Estrategias de Austeridad 2020' },
+            { texto: 'Convocatoria Seguro Estudiantil 2020' },
+            { texto: 'Comité de Ética (CEPCI)' },
+            { texto: 'Decreto de Creación del TecNM' },
+            { texto: 'Informe Anual de Actividades' },
+            { texto: 'Programa Institucional de Desarrollo' },
+            { texto: 'Código de Conducta' },
+            { texto: 'Plan Nacional de Desarrollo' },
+            { texto: 'Agenda 2030' }
+        ];
+
+        const contenidoBotones = document.getElementById('contenidoBotones');
+        const indicadoresBotones = document.getElementById('indicadoresBotones');
+
+        const botonesPorSlide = 4;
+        const totalSlidesBotones = Math.ceil(botones.length / botonesPorSlide);
+
+        for (let i = 0; i < totalSlidesBotones; i++) {
+            const slide = document.createElement('div');
+            slide.className = 'carousel-item' + (i === 0 ? ' active' : '');
+
+            const fila = document.createElement('div');
+            fila.className = 'fila-botones';
+
+            for (let j = 0; j < botonesPorSlide; j++) {
+                const index = i * botonesPorSlide + j;
+                if (index >= botones.length) break;
+
+                const boton = botones[index];
+                const caja = document.createElement('a');
+                caja.href = '#';
+                caja.className = 'boton-gris';
+                caja.textContent = boton.texto;
+
+                fila.appendChild(caja);
+            }
+
+            slide.appendChild(fila);
+            contenidoBotones.appendChild(slide);
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.setAttribute('data-bs-target', '#carruselBotones');
+            btn.setAttribute('data-bs-slide-to', i);
+            if (i === 0) btn.classList.add('active');
+            indicadoresBotones.appendChild(btn);
+        }
+    </script>
+
+    <!-- Script para el contador de visitas -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const contador = document.getElementById('contadorVisitas');
+            if (contador) {
+                const visitas = Math.floor(Math.random() * 900000) + 100000;
+                contador.textContent = visitas.toLocaleString('es-MX');
+            }
+        });
+    </script>
+
+    <!-- Script para aumentar/disminuir tamaño de texto -->
+    <script>
+        let tamanoActual = 100;
+        const paso = 10;
+        const minTamano = 70;
+        const maxTamano = 150;
+
+        function cambiarTamano(direccion) {
+            tamanoActual += direccion * paso;
+            if (tamanoActual < minTamano) tamanoActual = minTamano;
+            if (tamanoActual > maxTamano) tamanoActual = maxTamano;
+            aplicarTamano();
+        }
+
+        function resetTamano() {
+            tamanoActual = 100;
+            aplicarTamano();
+        }
+
+        function aplicarTamano() {
+            const escala = tamanoActual / 100;
+
+            const selectores = [
+                'p', 'span', 'li', 'a', 'label',
+                '.texto-footer', '.lista-enlaces-footer a', '.texto-franja',
+                '.lista-franja a', '.enlace-franja', '.titulo-footer',
+                '.btn-leer-mas'
+            ];
+
+            selectores.forEach(sel => {
+                document.querySelectorAll(sel).forEach(el => {
+                    if (
+                        el.closest('.titulo-seccion') ||
+                        el.closest('.tarjeta-noticia .titulo-noticia') ||
+                        el.closest('.boton-gris') ||
+                        el.closest('.tarjeta-sitio') ||
+                        el.closest('.navbar-custom') ||
+                        el.closest('.titulo-red') ||
+                        el.closest('.caja-red-social') ||
+                        el.closest('.columna-info-footer .titulo-footer') ||
+                        el.closest('.franja-gobierno .titulo-franja') ||
+                        el.tagName === 'IFRAME'
+                    ) {
+                        return;
+                    }
+
+                    if (!el.dataset.tamanoOriginal) {
+                        const estilo = window.getComputedStyle(el);
+                        el.dataset.tamanoOriginal = parseFloat(estilo.fontSize);
+                    }
+
+                    const tamanoBase = parseFloat(el.dataset.tamanoOriginal);
+                    el.style.fontSize = (tamanoBase * escala) + 'px';
+                });
+            });
+        }
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

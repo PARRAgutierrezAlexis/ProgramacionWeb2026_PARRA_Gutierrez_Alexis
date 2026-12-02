@@ -1,0 +1,971 @@
+/* =========================================
+   ESTILOS PERSONALIZADOS - TECNM TUXTEPEC
+   ========================================= */
+
+:root {
+    --guinda: #611232;
+    --azul-marino: #10316b;
+    --dorado: #a57f2c;
+    --verde: #4CAF50;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+   1. BARRA SUPERIOR (GOBIERNO)
+   ========================================= */
+.top-bar {
+    background-color: var(--guinda);
+    color: white;
+    padding: 8px 0;
+    font-size: 0.9rem;
+}
+
+.top-bar .logo-gobierno {
+    height: 45px;
+    width: auto;
+}
+
+.botones-top-bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.link-top-bar {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.link-top-bar:hover {
+    color: #f0c9d8;
+    text-decoration: underline;
+}
+
+.btn-gom {
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 18px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+}
+
+.btn-gom:hover {
+    background-color: #b71c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* =========================================
+   2. ENCABEZADO INSTITUCIONAL
+   ========================================= */
+.header-institucional {
+    background-color: white;
+    padding: 15px 30px 15px 10px;
+    border-bottom: 3px solid var(--guinda);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logos-header { gap: 20px !important; }
+
+.logo-sep, .logo-tecnm {
+    height: 65px;
+    width: auto;
+    transition: transform 0.3s ease;
+}
+
+.logo-sep:hover, .logo-tecnm:hover { transform: scale(1.05); }
+
+.separador-vertical {
+    width: 2px;
+    height: 55px;
+    background-color: #ddd;
+    margin: 0 10px;
+}
+
+.columna-logos {
+    display: flex;
+    flex-direction: column;
+}
+
+.buscador-institucional {
+    display: flex;
+    max-width: 420px;
+    width: 100%;
+}
+
+.buscador-grande {
+    flex: 1;
+    border: 2px solid var(--guinda);
+    border-right: none;
+    border-radius: 25px 0 0 25px;
+    padding: 8px 18px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.buscador-grande:focus {
+    box-shadow: 0 0 0 3px rgba(97, 18, 50, 0.15);
+}
+
+.btn-buscar {
+    background-color: var(--guinda);
+    color: white;
+    border: 2px solid var(--guinda);
+    border-radius: 0 25px 25px 0;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-buscar:hover {
+    background-color: var(--azul-marino);
+    border-color: var(--azul-marino);
+}
+
+.accessibility-icons a {
+    color: #333;
+    margin-left: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.accessibility-icons a:hover { color: var(--guinda); }
+
+.flag-icon {
+    width: 20px;
+    height: auto;
+    margin-right: 2px;
+}
+
+/* Botones A+ A- A */
+.btn-font {
+    color: #333;
+    margin-left: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-font:hover {
+    background-color: var(--guinda);
+    color: white;
+}
+
+.links-utiles {
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.links-utiles > a {
+    color: #333;
+    text-decoration: none;
+    margin-left: 10px;
+    transition: color 0.3s ease;
+}
+
+.links-utiles > a:hover { color: var(--guinda); }
+
+.dropdown-inline {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle-custom {
+    color: #333;
+    text-decoration: none;
+    margin-left: 10px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: color 0.3s ease;
+}
+
+.dropdown-toggle-custom:hover { color: var(--guinda); }
+
+.submenu-custom {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    border-top: 3px solid var(--guinda);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 220px;
+    z-index: 999;
+}
+
+.dropdown-inline:hover .submenu-custom { display: block; }
+
+.submenu-custom li a {
+    display: block;
+    padding: 10px 18px;
+    color: #333;
+    text-decoration: none;
+    font-size: 0.85rem;
+    border-bottom: 1px solid #eee;
+    transition: all 0.25s ease;
+}
+
+.submenu-custom li a:hover {
+    background-color: var(--guinda);
+    color: white;
+    padding-left: 25px;
+}
+
+.submenu-custom li:last-child a { border-bottom: none; }
+
+/* =========================================
+   3. MENÚ DE NAVEGACIÓN
+   ========================================= */
+.navbar-custom {
+    background-color: var(--azul-marino);
+    padding: 0;
+}
+
+.navbar-custom .nav-link {
+    color: white !important;
+    font-weight: 600;
+    padding: 12px 12px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.navbar-custom .dropdown-toggle::after {
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.navbar-custom .dropdown-menu {
+    background-color: var(--azul-marino);
+    border: none;
+    border-top: 3px solid var(--dorado);
+    border-radius: 0;
+    padding: 0;
+    margin-top: 0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+    min-width: 250px;
+}
+
+.navbar-custom .dropdown-item {
+    color: white;
+    padding: 10px 18px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.25s ease;
+    white-space: normal;
+}
+
+.navbar-custom .dropdown-item:last-child { border-bottom: none; }
+
+.navbar-custom .dropdown-item:hover {
+    background-color: var(--dorado);
+    color: white;
+    padding-left: 25px;
+}
+
+@media (min-width: 992px) {
+    .navbar-custom .nav-item.dropdown:hover .dropdown-menu {
+        display: block;
+        margin-top: 0;
+    }
+}
+
+/* =========================================
+   4. CARRUSEL PRINCIPAL
+   ========================================= */
+.hero-section {
+    position: relative;
+    width: 100%;
+}
+
+#carruselPrincipal .carousel-item {
+    height: 500px;
+    background-color: #000;
+}
+
+.imagen-carrusel {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#carruselPrincipal .carousel-indicators {
+    bottom: 20px;
+    z-index: 5;
+}
+
+#carruselPrincipal .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.5);
+    border: 2px solid white;
+    margin: 0 6px;
+    transition: all 0.3s ease;
+}
+
+#carruselPrincipal .carousel-indicators button.active {
+    background-color: var(--dorado);
+    transform: scale(1.3);
+}
+
+#carruselPrincipal .carousel-control-prev-icon,
+#carruselPrincipal .carousel-control-next-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0,0,0,0.4);
+    border-radius: 50%;
+    background-size: 50%;
+    padding: 20px;
+}
+
+#carruselPrincipal .carousel-control-prev:hover .carousel-control-prev-icon,
+#carruselPrincipal .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--guinda);
+}
+
+/* =========================================
+   5. SECCIÓN COMUNICACIÓN (NOTICIAS)
+   ========================================= */
+.seccion-comunicacion {
+    background-color: #f5f5f5;
+    padding: 60px 20px 90px 20px;
+    margin: 40px 0;
+    width: 100%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    color: #555;
+    font-size: 2.8rem;
+    font-weight: 300;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.linea-decorativa {
+    width: 80px;
+    height: 4px;
+    background-color: var(--guinda);
+    margin: 0 auto 50px auto;
+    border-radius: 2px;
+}
+
+.tarjeta-noticia {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-noticia:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.imagen-noticia {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cuerpo-noticia {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.titulo-noticia {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.btn-leer-mas {
+    display: inline-block;
+    color: var(--azul-marino);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    padding: 8px 0;
+    transition: color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-leer-mas:hover {
+    color: var(--guinda);
+    transform: translateX(5px);
+}
+
+.btn-leer-mas::after {
+    content: ' →';
+    margin-left: 3px;
+    transition: margin-left 0.3s ease;
+}
+
+.btn-leer-mas:hover::after { margin-left: 8px; }
+
+#carruselNoticias .carousel-control-prev,
+#carruselNoticias .carousel-control-next {
+    width: 5%;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+#carruselNoticias .carousel-control-prev:hover,
+#carruselNoticias .carousel-control-next:hover { opacity: 1; }
+
+#carruselNoticias .carousel-control-prev-icon,
+#carruselNoticias .carousel-control-next-icon {
+    width: 35px;
+    height: 35px;
+    background-color: var(--azul-marino);
+    border-radius: 50%;
+    background-size: 45%;
+    padding: 18px;
+    transition: background-color 0.3s ease;
+}
+
+#carruselNoticias .carousel-control-prev:hover .carousel-control-prev-icon,
+#carruselNoticias .carousel-control-next:hover .carousel-control-next-icon {
+    background-color: var(--guinda);
+}
+
+.indicadores-noticias {
+    bottom: -55px;
+}
+
+.indicadores-noticias button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    border: none;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+}
+
+.indicadores-noticias button.active {
+    background-color: var(--guinda);
+    transform: scale(1.3);
+}
+
+/* =========================================
+   6. SECCIÓN SÍGUENOS
+   ========================================= */
+.seccion-siguenos {
+    background-color: #f5f5f5;
+    padding: 60px 20px 80px 20px;
+    margin-top: 40px;
+}
+
+.contenedor-redes {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.fila-redes {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+
+.caja-red-social {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 450px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.caja-red-social:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.titulo-red {
+    padding: 12px 18px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.titulo-red i { font-size: 1.2rem; }
+
+.youtube-titulo { background-color: #ff0000; }
+.facebook-titulo { background-color: #1877f2; }
+
+.contenido-red {
+    padding: 10px;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.iframe-red {
+    width: 100%;
+    height: 380px;
+    border-radius: 6px;
+    background-color: white;
+}
+
+/* =========================================
+   7. CARRUSEL DE BOTONES GRISES
+   ========================================= */
+.seccion-botones-grises {
+    background-color: #ffffff;
+    padding: 40px 20px 60px 20px;
+}
+
+#carruselBotones {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 60px;
+}
+
+.fila-botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.boton-gris {
+    background: linear-gradient(145deg, #a8a8a8, #8e8e8e);
+    color: white;
+    text-decoration: none;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 500;
+    width: 200px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    line-height: 1.3;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.boton-gris:hover {
+    background: linear-gradient(145deg, #611232, #4a0e26);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#carruselBotones .carousel-control-prev,
+#carruselBotones .carousel-control-next {
+    width: 50px;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+}
+
+#carruselBotones .carousel-control-prev { left: -10px; }
+#carruselBotones .carousel-control-next { right: -10px; }
+
+#carruselBotones .carousel-control-prev:hover,
+#carruselBotones .carousel-control-next:hover { opacity: 1; }
+
+#carruselBotones .carousel-control-prev-icon,
+#carruselBotones .carousel-control-next-icon {
+    width: 35px;
+    height: 35px;
+    background-color: transparent;
+    background-size: 100%;
+    filter: invert(30%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(80%) contrast(100%);
+}
+
+.indicadores-botones {
+    bottom: -40px;
+}
+
+.indicadores-botones button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ccc;
+    border: none;
+    margin: 0 4px;
+    transition: all 0.3s ease;
+}
+
+.indicadores-botones button.active {
+    background-color: var(--guinda);
+    transform: scale(1.3);
+}
+
+/* =========================================
+   8. SITIOS DE INTERÉS
+   ========================================= */
+.seccion-sitios {
+    background-color: #f5f5f5;
+    padding: 60px 20px 80px 20px;
+}
+
+.fila-sitios {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-sitio {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 200px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.tarjeta-sitio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.logo-sitio {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-sitio:hover .logo-sitio { transform: scale(1.08); }
+
+/* =========================================
+   9. FOOTER UBÍCANOS
+   ========================================= */
+.footer-ubicacion {
+    width: 100%;
+    margin-top: 40px;
+    border-top: 3px solid var(--dorado);
+}
+
+.columna-info-footer {
+    background-color: var(--azul-marino);
+    padding: 40px 35px;
+    color: white;
+}
+
+.bloque-footer { margin-bottom: 25px; }
+.bloque-footer:last-child { margin-bottom: 0; }
+
+.titulo-footer {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--dorado);
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+.texto-footer {
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 0 10px 0;
+}
+
+.texto-footer a {
+    color: var(--dorado);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.texto-footer a:hover { color: white; text-decoration: underline; }
+
+.lista-enlaces-footer { list-style: none; padding: 0; margin: 0; }
+.lista-enlaces-footer li { margin-bottom: 8px; }
+
+.lista-enlaces-footer a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.lista-enlaces-footer a::before {
+    content: '▸ ';
+    color: var(--dorado);
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.lista-enlaces-footer a:hover { color: var(--dorado); padding-left: 5px; }
+
+.contador-visitas {
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    color: var(--dorado) !important;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 3px;
+}
+
+.columna-mapa {
+    padding: 0;
+    min-height: 500px;
+    background-color: var(--azul-marino);
+}
+
+.mapa-iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    border: 0;
+    display: block;
+}
+
+/* =========================================
+   10. FRANJA GOBIERNO
+   ========================================= */
+.franja-gobierno {
+    background-color: var(--guinda);
+    color: white;
+    padding: 40px 30px;
+    width: 100%;
+}
+
+.franja-gobierno .row {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.logo-gobierno-footer {
+    height: 75px;
+    width: auto;
+    margin-bottom: 15px;
+}
+
+.titulo-franja {
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    display: inline-block;
+}
+
+.lista-franja { list-style: none; padding: 0; margin: 0; }
+.lista-franja li { margin-bottom: 10px; }
+
+.lista-franja a {
+    color: #e8d5dc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+    line-height: 1.4;
+}
+
+.lista-franja a:hover {
+    color: white;
+    text-decoration: underline;
+    padding-left: 4px;
+}
+
+.texto-franja {
+    color: #e8d5dc;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0 0 15px 0;
+}
+
+.enlace-franja {
+    color: white;
+    text-decoration: underline;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.enlace-franja:hover { color: #f0c9d8; text-decoration: none; }
+
+.redes-franja {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
+.redes-franja a {
+    color: white;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.redes-franja a:hover {
+    color: #f0c9d8;
+    transform: scale(1.15) translateY(-3px);
+}
+
+.telefono-franja {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.telefono-franja i { color: white; font-size: 1.8rem; }
+
+.numero-telefono {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.texto-telefono {
+    color: #e8d5dc;
+    font-size: 0.75rem;
+    line-height: 1.2;
+    font-weight: 500;
+}
+
+/* =========================================
+   11. BOTÓN FLOTANTE
+   ========================================= */
+.floating-close {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: var(--azul-marino);
+    color: white;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.floating-close:hover { background-color: var(--guinda); transform: scale(1.1); }
+
+/* =========================================
+   12. RESPONSIVE
+   ========================================= */
+@media (max-width: 992px) {
+    .boton-gris { width: 170px; height: 120px; font-size: 0.85rem; }
+    #carruselBotones { padding: 0 40px; }
+    .caja-red-social { width: 400px; }
+    .iframe-red { height: 320px; }
+    .columna-info-footer { padding: 30px 25px; }
+    .columna-mapa { min-height: 400px; }
+    .mapa-iframe { min-height: 400px; }
+    .franja-gobierno { padding: 35px 20px; }
+    .logo-gobierno-footer { height: 60px; }
+}
+
+@media (max-width: 768px) {
+    .header-institucional .d-flex { flex-direction: column; text-align: center; }
+    .accessibility-icons { margin-top: 10px; justify-content: center; }
+    #carruselPrincipal .carousel-item,
+    .imagen-carrusel { height: 280px; }
+    .logo-sep, .logo-tecnm { height: 45px; }
+    .top-bar .logo-gobierno { height: 35px; }
+    .buscador-institucional { max-width: 100%; }
+    .columna-logos { align-items: center; }
+    .links-utiles { flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+    .titulo-seccion { font-size: 2rem; }
+    #carruselNoticias .carousel-control-prev,
+    #carruselNoticias .carousel-control-next { width: 10%; }
+    .tarjeta-noticia { margin-bottom: 20px; }
+    .indicadores-noticias { bottom: -45px; }
+    .seccion-comunicacion { padding: 40px 10px 70px 10px; }
+    .caja-red-social { width: 100%; }
+    .iframe-red { height: 280px; }
+    .seccion-siguenos { padding: 40px 10px 60px 10px; }
+    .boton-gris { width: 100%; max-width: 300px; height: auto; padding: 20px 15px; font-size: 0.9rem; }
+    .fila-botones { flex-direction: column; gap: 12px; }
+    #carruselBotones { padding: 0 30px; }
+    .tarjeta-sitio { width: 140px; height: 110px; }
+    .seccion-sitios, .seccion-botones-grises { padding: 40px 10px; }
+    .titulo-footer { font-size: 1.1rem; }
+    .texto-footer, .lista-enlaces-footer a { font-size: 0.85rem; }
+    .columna-mapa, .mapa-iframe { min-height: 300px; }
+    .franja-gobierno { padding: 30px 15px; }
+    .titulo-franja { font-size: 0.95rem; margin-top: 10px; }
+    .lista-franja a, .texto-franja { font-size: 0.85rem; }
+    .redes-franja { gap: 15px; }
+    .redes-franja a { font-size: 1.3rem; }
+    .numero-telefono { font-size: 1.6rem; }
+    .telefono-franja i { font-size: 1.5rem; }
+}
